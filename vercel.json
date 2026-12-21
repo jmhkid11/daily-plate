@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/analyze-meal.mjs": {
+      "maxDuration": 60
+    }
+  }
+}
